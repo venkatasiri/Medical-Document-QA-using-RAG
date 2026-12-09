@@ -1,0 +1,51 @@
+# Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Uploads (don't commit uploaded files)
+uploads/
+
+# Docker / runtime logs
+*.log
+chroma_data/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights — large binary files, download with scripts/download_models.py
+backend/models/
+models/
+
+# Kiro agent workflow artifacts
+.agents/
+backend/.agents/
+
+# Test databases
+*.db
